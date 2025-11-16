@@ -1,0 +1,53 @@
+
+---
+
+# ✅ **.gitignore (copy-paste ready)**
+
+This will work for Python + ML projects.
+
+```gitignore
+# Virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment files
+*.env
+.env*
+
+# Model files
+models/*.h5
+models/*.pkl
+models/*.pt
+models/*.joblib
+
+# Data files
+data/*.csv
+data/*.xlsx
+data/*.json
+data/raw/
+data/interim/
+data/processed/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE directories
+.vscode/
+.idea/
+
+# Build
+dist/
+build/
