@@ -186,7 +186,7 @@ MIT License — free to use, modify, and distribute.
 ## 👨‍💻 Author
 
 **Your Name**  
-GitHub: [@yourusername](https://github.com/yourusername)  
+GitHub: [@AzghanAhmad](https://github.com/AzghanAhmad/)
 Built with ❤️ using **Streamlit + Scikit-learn + Python**
 
 ---
